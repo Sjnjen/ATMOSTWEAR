@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="ATMOSWEAR — Dress for the atmosphere. A global weather-powered fashion and personal styling experience.">
+  <title>ATMOSWEAR — Dress for the atmosphere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="announcement"><span>THE WORLD, IN STYLE.</span><span class="announcement-center">Weather-led dressing, wherever you are.</span><a href="#journal">Explore the journal <i data-lucide="arrow-up-right"></i></a></div>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="ATMOSWEAR home">ATMOS<span>WEAR</span><small> DRESS FOR THE ATMOSPHERE</small></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#stylist">The Stylist</a><a href="#forecast">Forecast</a><a href="#wardrobe">My Wardrobe</a><a href="#journal">Journal</a>
+    </nav>
+    <div class="header-actions"><button class="icon-btn search-open" aria-label="Search"><i data-lucide="search"></i></button><button class="text-btn" id="accountBtn">Sign in</button><button class="menu-btn" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">A NEW WAY TO GET DRESSED</p>
+        <h1>Style that<br><em>feels the forecast.</em></h1>
+        <p class="hero-copy">A considered wardrobe starts with the world outside. Discover what to wear, wherever the day takes you.</p>
+        <a class="button button-light" href="#stylist">Discover your look <i data-lucide="arrow-up-right"></i></a>
+      </div>
+      <div class="hero-bottom"><span>01 / WEATHER MEETS WARDROBE</span><span>GLOBAL STYLE INTELLIGENCE</span><span>EST. MMXXVI</span></div>
+      <div class="hero-vertical">ATMOSWEAR — DRESS FOR THE ATMOSPHERE</div>
+    </section>
+
+    <section class="weather-strip section-pad">
+      <div class="weather-location"><span class="eyebrow">YOUR ATMOSPHERE</span><div class="location-line"><i data-lucide="map-pin"></i><strong id="locationName">Finding your location…</strong><button id="changeLocation" class="inline-link">Change</button></div></div>
+      <div class="weather-main"><div class="weather-temp"><span id="currentTemp">--°</span><i data-lucide="cloud-sun" id="weatherIcon"></i></div><div><strong id="weatherCondition">Checking the skies</strong><small id="weatherDetails">Live local conditions</small></div></div>
+      <div class="weather-meta"><div><small>FEELS LIKE</small><strong id="feelsLike">--°</strong></div><div><small>WIND</small><strong id="windSpeed">-- km/h</strong></div><div><small>HUMIDITY</small><strong id="humidity">--%</strong></div></div>
+      <button class="round-arrow" id="refreshWeather" aria-label="Refresh weather"><i data-lucide="refresh-cw"></i></button>
+    </section>
+
+    <section class="intro-section section-pad">
+      <div class="intro-left"><span class="eyebrow">THE ATMOSWEAR APPROACH</span><h2>Dress with<br><em>intention.</em></h2></div>
+      <div class="intro-right"><p class="intro-text">Not just what looks good. What feels right. ATMOSWEAR brings together live weather, considered styling and a little curiosity to help you meet every day beautifully prepared.</p><a class="underlined-link" href="#stylist">Meet your new stylist <i data-lucide="arrow-up-right"></i></a></div>
+    </section>
+
+    <section class="stylist-section" id="stylist">
+      <div class="section-heading section-pad"><div><span class="eyebrow">01 / THE DAILY EDIT</span><h2>Your day, <em>styled.</em></h2></div><p>Tell us the mood. We'll read the weather<br>and put a look together.</p></div>
+      <div class="stylist-layout section-pad">
+        <div class="stylist-controls">
+          <label class="field-label" for="occasion">WHAT'S ON YOUR AGENDA?</label>
+          <select id="occasion"><option value="everyday">Everyday / Off-duty</option><option value="work">Work & meetings</option><option value="date">Date night</option><option value="active">Active & outdoors</option><option value="event">An occasion</option></select>
+          <label class="field-label" for="styleMood">YOUR STYLE MOOD</label>
+          <div class="choice-grid" id="styleChoices"><button class="choice active" data-style="minimal">Quiet luxury</button><button class="choice" data-style="street">Modern street</button><button class="choice" data-style="classic">Modern classic</button><button class="choice" data-style="creative">Creative ease</button></div>
+          <label class="field-label" for="dressCode">DRESSING FOR</label>
+          <select id="dressCode"><option value="any">Any / Open to ideas</option><option value="feminine">Feminine</option><option value="masculine">Masculine</option><option value="androgynous">Androgynous</option></select>
+          <button class="button button-dark full" id="generateLook">Create my outfit <i data-lucide="sparkles"></i></button>
+          <p class="fine-print">Your recommendations adapt to the weather in your selected location.</p>
+        </div>
+        <div class="look-panel">
+          <div class="look-photo" id="lookPhoto"><div class="look-photo-label">THE DAILY EDIT <span id="lookDate"></span></div><div class="look-caption" id="lookCaption">A considered look for the day ahead.</div></div>
+          <div class="look-details"><div><span class="eyebrow">YOUR WEATHER-LED LOOK</span><h3 id="lookTitle">The effortless layer</h3><p id="lookDescription">A versatile starting point, tailored to your local conditions.</p></div><div class="look-tags" id="lookTags"><span>Layered</span><span>Easy elegance</span><span>All-day comfort</span></div><button class="save-look" id="saveLook"><i data-lucide="bookmark"></i> Save this look</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="forecast-section section-pad" id="forecast">
+      <div class="section-heading"><div><span class="eyebrow">02 / LOOKING AHEAD</span><h2>The week, <em>in perspective.</em></h2></div><p>Seven days of weather, translated<br>into wardrobe inspiration.</p></div>
+      <div class="forecast-grid" id="forecastGrid"><div class="forecast-loading">Your forecast is on its way…</div></div>
+    </section>
+
+    <section class="editorial-feature">
+      <div class="editorial-image"></div><div class="editorial-copy"><span class="eyebrow light">THE ART OF GETTING DRESSED</span><h2>Make room for<br><em>the unexpected.</em></h2><p>Personal style isn't a formula. It's a conversation between how you feel, where you're going and the atmosphere around you.</p><a class="button button-light" href="#journal">Read the journal <i data-lucide="arrow-up-right"></i></a></div>
+    </section>
+
+    <section class="wardrobe-section section-pad" id="wardrobe">
+      <div class="section-heading"><div><span class="eyebrow">03 / YOUR PERSONAL EDIT</span><h2>A wardrobe that<br><em>knows you.</em></h2></div><p>Keep the looks you love. Build a collection<br>that makes getting dressed feel effortless.</p></div>
+      <div class="wardrobe-content"><div class="wardrobe-visual"><div class="wardrobe-orbit orbit-one"></div><div class="wardrobe-orbit orbit-two"></div><div class="wardrobe-center"><i data-lucide="layers-3"></i><span>YOUR<br>WARDROBE</span></div></div><div class="wardrobe-info"><h3>Your style, in one place.</h3><p>Save daily edits, collect outfit inspiration and return to the combinations that feel most like you. Your saved looks stay on this device.</p><div class="wardrobe-stats"><div><strong id="savedCount">0</strong><small>SAVED LOOKS</small></div><div><strong>7</strong><small>DAY FORECAST</small></div><div><strong>∞</strong><small>WAYS TO STYLE</small></div></div><a class="underlined-link" href="#savedLooks">View saved looks <i data-lucide="arrow-up-right"></i></a></div></div>
+      <div class="saved-looks" id="savedLooks"></div>
+    </section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-heading"><div><span class="eyebrow">04 / THE CONSIDERED SHOP</span><h2>Pieces worth<br><em>keeping.</em></h2></div><p>A curated starting point for building<br>a wardrobe that works harder.</p></div>
+      <div class="shop-grid">
+        <a class="shop-card" href="#" data-shop><div class="shop-image shop-one"></div><span class="eyebrow">THE FOUNDATION</span><h3>The perfect white shirt</h3><p>One piece. Endless possibilities.</p><span class="shop-cta">Explore the edit <i data-lucide="arrow-up-right"></i></span></a>
+        <a class="shop-card" href="#" data-shop><div class="shop-image shop-two"></div><span class="eyebrow">LIGHT LAYERS</span><h3>Considered outerwear</h3><p>For when the atmosphere shifts.</p><span class="shop-cta">Explore the edit <i data-lucide="arrow-up-right"></i></span></a>
+        <a class="shop-card" href="#" data-shop><div class="shop-image shop-three"></div><span class="eyebrow">EVERYDAY FORM</span><h3>The versatile trouser</h3><p>Comfort, with a point of view.</p><span class="shop-cta">Explore the edit <i data-lucide="arrow-up-right"></i></span></a>
+      </div>
+      <p class="affiliate-note">Some future product links may be affiliate links. We may earn a commission at no extra cost to you.</p>
+    </section>
+
+    <section class="journal-section section-pad" id="journal">
+      <div class="section-heading"><div><span class="eyebrow">05 / THE ATMOSWEAR JOURNAL</span><h2>Notes on <em>personal style.</em></h2></div><a class="underlined-link" href="#newsletter">Stay in the atmosphere <i data-lucide="arrow-up-right"></i></a></div>
+      <div class="journal-grid">
+        <article class="journal-card journal-large"><div class="journal-image journal-img-one"></div><div class="journal-meta">STYLE NOTES · 5 MIN READ</div><h3>The quiet power of a well-built wardrobe</h3><p>Less noise, more intention. A thoughtful approach to the pieces you reach for.</p><a href="#newsletter" class="underlined-link">Read the story <i data-lucide="arrow-up-right"></i></a></article>
+        <article class="journal-card"><div class="journal-image journal-img-two"></div><div class="journal-meta">THE WEATHER EDIT · 4 MIN READ</div><h3>How to dress when the forecast can't decide</h3><p>Layering is less about more clothes and more about smart choices.</p><a href="#newsletter" class="underlined-link">Read the story <i data-lucide="arrow-up-right"></i></a></article>
+        <article class="journal-card"><div class="journal-image journal-img-three"></div><div class="journal-meta">A GLOBAL PERSPECTIVE · 6 MIN READ</div><h3>Personal style has no postcode</h3><p>Good style travels. The details simply change with the atmosphere.</p><a href="#newsletter" class="underlined-link">Read the story <i data-lucide="arrow-up-right"></i></a></article>
+      </div>
+    </section>
+
+    <section class="newsletter-section section-pad" id="newsletter"><div><span class="eyebrow light">A NOTE FROM ATMOSWEAR</span><h2>Stay in the<br><em>atmosphere.</em></h2></div><form id="newsletterForm"><p>Occasional style notes, weather-led inspiration and new things worth discovering.</p><div class="newsletter-input"><input type="email" id="newsletterEmail" placeholder="Your email address" required><button aria-label="Subscribe"><i data-lucide="arrow-right"></i></button></div><small id="newsletterMessage">By subscribing, you agree to receive occasional updates.</small></form></section>
+  </main>
+  <footer class="site-footer"><div class="footer-top"><a class="wordmark footer-wordmark" href="#">ATMOS<span>WEAR</span><small> DRESS FOR THE ATMOSPHERE</small></a><p>Where the forecast meets<br>your point of view.</p><div class="footer-links"><a href="#stylist">The Stylist</a><a href="#forecast">Forecast</a><a href="#wardrobe">Wardrobe</a><a href="#journal">Journal</a></div></div><div class="footer-bottom"><span>© 2026 ATMOSWEAR. ALL RIGHTS RESERVED.</span><span>MADE FOR EVERYWHERE.</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+
+  <div class="modal-backdrop" id="locationModal"><div class="modal"><button class="modal-close" data-close aria-label="Close"><i data-lucide="x"></i></button><span class="eyebrow">CHANGE YOUR ATMOSPHERE</span><h2>Where are you <em>today?</em></h2><p>Search for a city anywhere in the world.</p><div class="search-field"><i data-lucide="search"></i><input id="citySearch" placeholder="Try Cape Town, London, Tokyo…" autocomplete="off"></div><div id="locationResults" class="location-results"></div></div></div>
+  <div class="modal-backdrop" id="accountModal"><div class="modal"><button class="modal-close" data-close aria-label="Close"><i data-lucide="x"></i></button><span class="eyebrow">YOUR PERSONAL EDIT</span><h2>Welcome to <em>your world.</em></h2><p>Account sign-in will be enabled when your Supabase project is connected. Your saved looks currently stay on this device.</p><button class="button button-dark full" data-close>Continue exploring</button></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
